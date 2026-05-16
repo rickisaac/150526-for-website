@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philia Events | Categories</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#0B0C10] text-[#F5F5F5] antialiased">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-[#0B0C10]/90 backdrop-blur-md border-b border-[#D4AF37]/20 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <i data-lucide="crown" class="w-8 h-8 text-[#D4AF37] group-hover:scale-110 transition-transform"></i>
+                    <span class="text-2xl font-serif font-bold text-[#F5F5F5] tracking-widest">
+                        PHILIA
+                    </span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="categories.html" class="text-[#D4AF37] transition-colors text-sm uppercase tracking-wider font-medium">Services</a>
+                    <a href="index.html#about" class="text-[#C0C0C0] hover:text-[#D4AF37] transition-colors text-sm uppercase tracking-wider font-medium">Philosophy</a>
+                    <a href="#" class="text-[#C0C0C0] hover:text-[#D4AF37] transition-colors text-sm uppercase tracking-wider font-medium">Portfolio</a>
+                </div>
+
+                <!-- Desktop Icons -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="px-6 py-2 bg-[#D4AF37] text-[#0B0C10] text-sm font-bold uppercase tracking-wider hover:bg-[#F7E7CE] transition-all">
+                        Sign In
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-[#C0C0C0] hover:text-[#D4AF37]">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0B0C10] border-b border-[#D4AF37]/20 absolute w-full top-full left-0">
+            <div class="px-4 pt-2 pb-6 space-y-4">
+                <a href="categories.html" class="block text-[#D4AF37] text-lg uppercase tracking-wider py-2">Services</a>
+                <a href="index.html#about" class="block text-[#C0C0C0] hover:text-[#D4AF37] text-lg uppercase tracking-wider py-2">Philosophy</a>
+                <a href="#" class="block text-[#C0C0C0] hover:text-[#D4AF37] text-lg uppercase tracking-wider py-2">Portfolio</a>
+                <div class="pt-4 border-t border-[#D4AF37]/10">
+                    <a href="#" class="block text-center w-full bg-[#D4AF37] text-[#0B0C10] font-bold py-3 uppercase tracking-wider">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="min-h-screen bg-[#0B0C10] pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h1 class="text-[#D4AF37] text-sm font-bold tracking-[0.3em] uppercase mb-4">Our Offerings</h1>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-[#F5F5F5]">
+                    Curated Experiences
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Hardcoded Categories (replicating the database models) -->
+
+                <!-- Category 1 -->
+                <a href="#" class="animate-on-scroll group block relative h-[400px] bg-[#1F2833] border border-[#D4AF37]/20 rounded-xl overflow-hidden hover:border-[#D4AF37] transition-all duration-500">
+                    <div class="absolute inset-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B0C10] via-[#0B0C10]/80 to-transparent z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1513278974582-3e1b4a4fa21e?q=80&w=1974&auto=format&fit=crop" alt="Surprises" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 z-20 p-8 flex flex-col justify-end">
+                        <h3 class="text-2xl font-serif font-bold text-[#F5F5F5] mb-2">Surprises</h3>
+                        <p class="text-[#C0C0C0] text-sm mb-6 line-clamp-3">
+                            Main character energy only. Mind-blowing, jaw-dropping surprises to elevate your event to the next level.
+                        </p>
+                        <div class="flex items-center text-[#D4AF37] font-bold uppercase tracking-widest text-xs">
+                            View Services
+                            <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-2 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="#" class="animate-on-scroll delay-100 group block relative h-[400px] bg-[#1F2833] border border-[#D4AF37]/20 rounded-xl overflow-hidden hover:border-[#D4AF37] transition-all duration-500">
+                    <div class="absolute inset-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B0C10] via-[#0B0C10]/80 to-transparent z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2098&auto=format&fit=crop" alt="Décor" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 z-20 p-8 flex flex-col justify-end">
+                        <h3 class="text-2xl font-serif font-bold text-[#F5F5F5] mb-2">Décor</h3>
+                        <p class="text-[#C0C0C0] text-sm mb-6 line-clamp-3">
+                            Aesthetic, Pinterest-worthy event styling. We create immersive environments and picture-perfect scenes.
+                        </p>
+                        <div class="flex items-center text-[#D4AF37] font-bold uppercase tracking-widest text-xs">
+                            View Services
+                            <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-2 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="#" class="animate-on-scroll delay-200 group block relative h-[400px] bg-[#1F2833] border border-[#D4AF37]/20 rounded-xl overflow-hidden hover:border-[#D4AF37] transition-all duration-500">
+                    <div class="absolute inset-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B0C10] via-[#0B0C10]/80 to-transparent z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070&auto=format&fit=crop" alt="Special Effects" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 z-20 p-8 flex flex-col justify-end">
+                        <h3 class="text-2xl font-serif font-bold text-[#F5F5F5] mb-2">Special Effects</h3>
+                        <p class="text-[#C0C0C0] text-sm mb-6 line-clamp-3">
+                            Bring the drama. High-end, cinematic FX from cold sparks to low fog to make your event a literal movie.
+                        </p>
+                        <div class="flex items-center text-[#D4AF37] font-bold uppercase tracking-widest text-xs">
+                            View Services
+                            <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-2 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 4 -->
+                <a href="#" class="animate-on-scroll delay-300 group block relative h-[400px] bg-[#1F2833] border border-[#D4AF37]/20 rounded-xl overflow-hidden hover:border-[#D4AF37] transition-all duration-500">
+                    <div class="absolute inset-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B0C10] via-[#0B0C10]/80 to-transparent z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=2070&auto=format&fit=crop" alt="Complete Services" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 z-20 p-8 flex flex-col justify-end">
+                        <h3 class="text-2xl font-serif font-bold text-[#F5F5F5] mb-2">Complete Services</h3>
+                        <p class="text-[#C0C0C0] text-sm mb-6 line-clamp-3">
+                            End-to-end, white-glove event production for those who demand perfection in every detail.
+                        </p>
+                        <div class="flex items-center text-[#D4AF37] font-bold uppercase tracking-widest text-xs">
+                            View Services
+                            <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-2 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#0B0C10] border-t border-[#D4AF37]/20 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="flex items-center space-x-2 mb-6">
+                        <i data-lucide="crown" class="w-8 h-8 text-[#D4AF37]"></i>
+                        <span class="text-2xl font-serif font-bold text-[#F5F5F5] tracking-widest">
+                            PHILIA
+                        </span>
+                    </a>
+                    <p class="text-[#C0C0C0] max-w-sm text-sm leading-relaxed">
+                        Elevating moments into masterpieces. Philia Events is the premier luxury event management company specializing in breathtaking surprises, immaculate décor, and cinematic experiences.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-[#F5F5F5] font-serif font-bold mb-6 tracking-wider">EXPERIENCES</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-[#C0C0C0] hover:text-[#D4AF37] text-sm transition-colors">Surprises</a></li>
+                        <li><a href="#" class="text-[#C0C0C0] hover:text-[#D4AF37] text-sm transition-colors">Décor</a></li>
+                        <li><a href="#" class="text-[#C0C0C0] hover:text-[#D4AF37] text-sm transition-colors">Special Effects</a></li>
+                        <li><a href="#" class="text-[#C0C0C0] hover:text-[#D4AF37] text-sm transition-colors">Rentals</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-[#F5F5F5] font-serif font-bold mb-6 tracking-wider">CONNECT</h3>
+                    <p class="text-[#C0C0C0] text-sm">hello@philiaevents.com</p>
+                    <p class="text-[#C0C0C0] text-sm mt-2">+1 (800) LUX-EVENT</p>
+                </div>
+            </div>
+
+            <div class="border-t border-[#D4AF37]/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-[#C0C0C0]/60 text-xs">
+                    <span id="current-year"></span> Philia Events. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-[#C0C0C0]/60 hover:text-[#D4AF37] text-xs transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-[#C0C0C0]/60 hover:text-[#D4AF37] text-xs transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Current year for footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
